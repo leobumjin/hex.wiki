@@ -1,10 +1,10 @@
-# Welcome to the HEX
+# Welcome to the HEX 🧪
 
 
-채널 소개: 
+**소개**: 
 :test_tube:  Habitual Experiment (HEX) : 습관적인 실험
 
-목적: 작은 실험들을 많이 해보고 Big Conference 를 정복하자. 
+**목적**: 작은 실험들을 많이 해보고 Big Conference 를 정복하자. 
 (이렇게 정리된 코드들은 나중에 다른 실험을 위한 밑거름이 됩니다.)
 
 ### Features:
